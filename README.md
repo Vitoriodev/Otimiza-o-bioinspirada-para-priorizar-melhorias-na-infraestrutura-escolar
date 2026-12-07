@@ -22,3 +22,6 @@ projeto/
 ```
 
 Os arquivos públicos são grandes e não precisam ser versionados no Git. Resultados intermediários e gráficos ficam em `dados_tratados/` e `graficos/`. Execute novamente todas as células do notebook para gerar os resultados atualizados do algoritmo genético; arquivos CSV que já estavam na pasta antes dessa execução podem conter análises antigas e não devem ser usados como resultados atuais.
+
+### Nomes dos Dicentes:
+    Vitorio Augusto Moraes Cunha
