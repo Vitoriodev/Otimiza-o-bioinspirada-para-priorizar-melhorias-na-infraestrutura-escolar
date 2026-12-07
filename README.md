@@ -1,6 +1,6 @@
 # Otimização bioinspirada para priorizar melhorias na infraestrutura escolar
 
-Projeto de otimização pura com microdados do Censo Escolar para priorizar melhorias de infraestrutura por município. O único algoritmo avaliado é um algoritmo genético com mutação alta, executado com cinco seeds. Não há etapa de Machine Learning.
+Projeto de otimização pura com microdados do Censo Escolar para priorizar melhorias de infraestrutura por município. Avaliamos um único algoritmo genético em duas configurações de taxa de mutação (baixa e alta), executadas com as mesmas cinco seeds para comparar benefício, custo e variação entre execuções. Não há etapa de Machine Learning.
 
 ## Como preparar os dados
 
