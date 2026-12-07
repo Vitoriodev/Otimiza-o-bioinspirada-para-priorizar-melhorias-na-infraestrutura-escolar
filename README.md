@@ -25,3 +25,4 @@ Os arquivos públicos são grandes e não precisam ser versionados no Git. Resul
 
 ### Nomes dos Dicentes:
     Vitorio Augusto Moraes Cunha
+    João Manoel Medeiros Matos
