@@ -1,0 +1,8 @@
+# Microdados brutos do Censo Escolar (baixar conforme instruções no README)
+/dados/*
+!/dados/.gitkeep
+
+# Arquivos temporários do Jupyter
+**/.ipynb_checkpoints/
+*.py[cod]
+__pycache__/
