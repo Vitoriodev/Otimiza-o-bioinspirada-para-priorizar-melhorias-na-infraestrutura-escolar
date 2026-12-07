@@ -1,6 +1,6 @@
 # Otimização bioinspirada para priorizar melhorias na infraestrutura escolar
 
-Projeto de análise dos microdados do Censo Escolar para estimar e priorizar melhorias de infraestrutura por município.
+Projeto de otimização pura com microdados do Censo Escolar para priorizar melhorias de infraestrutura por município. O único algoritmo avaliado é um algoritmo genético com mutação alta, executado com cinco seeds. Não há etapa de Machine Learning.
 
 ## Como preparar os dados
 
@@ -21,4 +21,4 @@ projeto/
     └── ...
 ```
 
-Os arquivos públicos são grandes e não precisam ser versionados no Git. Resultados intermediários e gráficos ficam em `dados_tratados/` e `graficos/`.
+Os arquivos públicos são grandes e não precisam ser versionados no Git. Resultados intermediários e gráficos ficam em `dados_tratados/` e `graficos/`. Execute novamente todas as células do notebook para gerar os resultados atualizados do algoritmo genético; arquivos CSV que já estavam na pasta antes dessa execução podem conter análises antigas e não devem ser usados como resultados atuais.
